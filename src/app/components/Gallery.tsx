@@ -15,6 +15,11 @@ const photos = [
   { src: "/our-work/kitchen8.jpg",  alt: "Blue-grey modular kitchen with black glass upper cabinets",   category: "Kitchen"  },
   { src: "/our-work/kitchen9.jpg",  alt: "Two-tone grey gloss wall cabinet unit",                       category: "Kitchen"  },
   { src: "/our-work/kitchen10.jpg", alt: "Teal L-shape base cabinets with marble flooring",             category: "Kitchen"  },
+  { src: "/our-work/grey-modular-kitchen-front.webp", alt: "Grey L-shaped modular kitchen with patterned backsplash", category: "Kitchen" },
+  { src: "/our-work/white-fitted-wardrobe.webp", alt: "White fitted wardrobe with overhead storage", category: "Wardrobe" },
+  { src: "/our-work/wood-finish-kitchen.webp", alt: "Wood-finish modular kitchen with black countertop", category: "Kitchen" },
+  { src: "/our-work/rose-finish-kitchen.webp", alt: "Rose-finish kitchen cabinets with black handles", category: "Kitchen" },
+  { src: "/our-work/grey-modular-kitchen-detail.webp", alt: "Grey modular kitchen with ribbed glass wall cabinets, detail view", category: "Kitchen" },
 ];
 
 export function Gallery() {
